@@ -1,0 +1,4 @@
+interface:
+  display_name: "SD3.5 Runner"
+  short_description: "SD3.5 落地规约：MMDiT + rectified flow、本地权重、config 超参、资源闸门"
+

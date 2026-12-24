@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sampler Gatekeeper"
+  short_description: "采样器与评测正确性闸门：种子/步数/η/shift 记录、确定性自检、同源可比"
+

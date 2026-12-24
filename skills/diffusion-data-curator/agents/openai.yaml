@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diffusion Data Curator"
+  short_description: "扩散数据与 caption 治理：去重、分辨率桶、caption 清洗、来源与许可留痕"
+
